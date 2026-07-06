@@ -65,4 +65,5 @@ ppsspp1.17.1\memstick\PSP\TEXTURES\ULJS00190
 
 에뮬의 텍스처 체크후 실행  
 
-PSP 퀸즈 블레이드 스파이럴 카오스 한국어 패치
+<img width="1280" height="166" alt="image" src="https://github.com/user-attachments/assets/4e007c9b-e92c-43d5-9100-a9e6fc385e60" />
+
